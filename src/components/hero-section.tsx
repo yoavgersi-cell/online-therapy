@@ -70,7 +70,7 @@ export function HeroSection({
             </p>
           )}
 
-          <div className="mt-4 sm:mt-3 flex items-center gap-3 sm:gap-5">
+          <div className="mt-4 sm:mt-3 flex flex-wrap items-center gap-x-3 gap-y-1.5 sm:gap-5">
             {[
               { label: "Licensed Therapists", icon: Stethoscope },
               { label: "Top-Rated Platforms", icon: Star },
