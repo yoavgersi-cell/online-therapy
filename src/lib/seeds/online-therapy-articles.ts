@@ -553,9 +553,9 @@ export const onlineTherapyArticles: ArticleData[] = [
   },
   {
     slug: "how-much-does-betterhelp-cost",
-    title: "How Much Does betterhelp Cost Per Month? (2026)",
+    title: "betterhelp Pricing & Cost Per Month (2026): What Is Verified",
     description:
-      "betterhelp has no single price: insured members see copays cited from ~$23/session, self-pay varies by location, and financial aid cuts it further. The honest cost breakdown.",
+      "betterhelp pricing: insured copays cited from ~$23 per session, self-pay varies by location, and financial aid can lower it. What we verified and what we did not.",
     category: "Advice",
     readTime: "6 min read",
     publishedAt: UPDATED,
